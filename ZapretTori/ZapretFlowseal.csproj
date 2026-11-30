@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>ZapretFlowseal</RootNamespace>
+    <AssemblyName>ZapretFlowseal</AssemblyName>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>disable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>embedded</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=/_/ZapretTori</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+    <EmbeddedResource Include="image\CS2.jpg" LogicalName="ZapretTori.CS2.jpg" />
+    <EmbeddedResource Include="image\robrun.jpeg" LogicalName="ZapretTori.RobRun.jpeg" />
+  </ItemGroup>
+</Project>
+
+
+
